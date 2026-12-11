@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Our Little Love Story ❤️</title>
+<style>
+*{box-sizing:border-box} body{margin:0;min-height:100vh;font-family:Georgia,'Times New Roman',serif;background:linear-gradient(135deg,#ffdce8,#e7dcff,#d9f0ff);display:flex;align-items:center;justify-content:center;padding:18px;color:#573b50;overflow-x:hidden}
+.card{width:min(100%,520px);background:rgba(255,255,255,.91);border:1px solid #fff;border-radius:28px;padding:28px 23px;box-shadow:0 18px 55px #9b78a633;text-align:center;position:relative;z-index:2}
+.panda{font-size:66px;animation:bob 2s infinite ease-in-out}@keyframes bob{50%{transform:translateY(-9px)}}
+h1{font-size:clamp(27px,7vw,39px);color:#d65b91;margin:10px 0} p{line-height:1.7;font-size:16px}
+button{border:0;border-radius:999px;padding:13px 22px;margin:8px 5px;background:linear-gradient(90deg,#f58ab4,#b99af5);color:white;font-size:15px;font-weight:bold;box-shadow:0 7px 18px #d58bb455;cursor:pointer}
+button:active{transform:scale(.97)} .hidden{display:none}.small{font-size:13px;color:#9b7890}.answers{display:flex;flex-wrap:wrap;justify-content:center}.letter{text-align:left;white-space:normal;max-height:55vh;overflow:auto;padding:4px 8px}.letter p{font-size:15px}.heart{position:fixed;bottom:-30px;z-index:1;animation:float 7s linear forwards;pointer-events:none}@keyframes float{to{transform:translateY(-110vh) rotate(25deg);opacity:0}}
+#progress{height:6px;background:#f5dce9;border-radius:9px;margin:15px 0;overflow:hidden}#bar{height:100%;width:0;background:#e879aa;transition:width .3s}
+</style>
+</head>
+<body>
+<div class="card">
+ <section id="welcome">
+  <div class="panda">🐼💗</div>
+  <div class="small">A little surprise made with love</div>
+  <h1>Our Love Story</h1>
+  <p>For Rohit &amp; Asmita — two hearts, one beautiful journey. ❤️</p>
+  <p>Ready to open a little world made just for us?</p>
+  <button onclick="show('quiz')">YES, LET'S GO 💕</button>
+  <div class="small">Made with love, only for you.</div>
+ </section>
+ <section id="quiz" class="hidden">
+  <div class="panda">🐼🌷</div><h1 id="qtitle">A little question...</h1>
+  <div id="progress"><div id="bar"></div></div>
+  <p id="question"></p><div class="answers" id="answers"></div>
+  <p id="reaction"></p><button id="next" class="hidden" onclick="nextQ()">NEXT 💗</button>
+ </section>
+ <section id="ready" class="hidden">
+  <div class="panda">🐼💞🐼</div><h1>One last little surprise...</h1>
+  <p>There is something from my heart that I want you to read.</p>
+  <button onclick="countdown()">OPEN MY HEART ❤️</button>
+ </section>
+ <section id="count" class="hidden">
+  <div class="panda">💗</div><h1 id="number" style="font-size:70px">3</h1><p>Just a little moment...</p>
+ </section>
+ <section id="final" class="hidden">
+  <div class="panda">🐼💍🐼</div><div class="small">12.12.2025 — 12.12.2026</div>
+  <h1>Happy First Anniversary, Asmita! ❤️</h1>
+  <div class="letter">
+   <p><b>My dearest Asmita, meri Baby, meri Rasmalai, meri Wifey Ji… ❤️</b></p>
+   <p>Aaj hamare saath ka ek saal poora ho gaya. Sochta hoon toh kabhi-kabhi yakeen hi nahi hota ki ek saal pehle shuru hui hamari kahani aaj itni saari yaadon, hasi, chhoti-chhoti baaton, narazgiyon aur pyaare palon ka hissa ban chuki hai. Shayad ek saal calendar par sirf 365 din hota hai, lekin mere liye ismein bahut saari feelings, moments aur woh baatein hain jo main hamesha apne dil ke paas rakhna chahta hoon.</p>
+   <p>Mujhe hamari woh chhoti-chhoti baatein yaad rahengi—bina wajah hasi aa jaana, ek dusre ko manana, kabhi bachchon ki tarah zid karna, kabhi future ke sapne dekhna aur kabhi bas itna chahna ki din ke end mein ek baar tumse baat ho jaaye. Har pal perfect nahi tha, aur hum dono se galtiyan bhi hui hongi. Lekin main chahta hoon ki hum unse seekhein, ek dusre ko samjhein aur apne rishte ko pyaar ke saath-saath trust, respect aur patience se bhi sambhalein.</p>
+   <p>Baby, agar kabhi meri kisi baat se tumhara dil dukha ho, toh I am truly sorry. Main bhi seekh raha hoon ki apni feelings ko kaise achhe se samjhaun, kaise gusse se pehle baat karun aur kaise tumhari baat ko dhyaan se sunun. Main nahi chahta ki hum ek dusre ko badalne ki koshish karein; main chahta hoon ki hum dono apne best versions banein aur ek dusre ke liye safe, honest aur understanding jagah ban sakein.</p>
+   <p>Mere dil mein tumhare saath bahut saare sapne hain. Kabhi ek simple si shaadi ka sapna, jahan hum dono ek dusre ka haath pakad kar nayi zindagi shuru karein. Kabhi apne chhote se ghar ka sapna, jahan subah ki chai, hasi, thodi si nok-jhok aur dher saara pyaar ho. Kabhi future mein ek chhoti si daughter ka khayal, jise hum dono milkar pyaar, achhe sanskaar aur khushiyon se bada karein. Ye sab aaj ke pyaare sapne hain—aur in sapnon se bhi zyada zaroori hai ki hum aaj ek dusre ko izzat aur sachchai dein.</p>
+   <p>Main chahta hoon ki hum life ke har phase mein ek dusre ko encourage karein. Tum apne doctor banne ke sapne ki taraf badho, apni mehnat par proud feel karo, aur main bhi apne goals ke liye mehnat karun. Ek dusre ki success par khush hona, mushkil dinon mein bina judge kiye sunna, aur chhoti achievements ko celebrate karna—mere liye pyaar ka matlab ye bhi hai.</p>
+   <p>Thank you meri life mein aane ke liye, mujhe itni saari yaadein dene ke liye, aur hamari kahani ka hissa banne ke liye. Main promise karta hoon ki main perfect hone ka pretend nahi karunga, lekin behtar communicate karne, tumhari respect karne aur apni taraf se is rishte ko honestly nibhane ki koshish karta rahunga. Mujhe umeed hai hum dono bhi ek dusre ko wahi care aur understanding denge jiske hum dono haqdar hain.</p>
+   <p>Aaj bas itna kehna hai: hamara pehla saal mere liye special hai, aur main chahta hoon ki aage ke din khushiyon, growth, trust aur beautiful memories se bhare hon. Chahe life kitni bhi busy ho jaaye, apne dreams ke saath-saath apne dil ki baat kehna kabhi mat chhodna.</p>
+   <p><b>Happy 1st Anniversary, meri Baby. ❤️🐼</b><br>Here’s to our first chapter, and to all the beautiful chapters life may bring. I love you so, so much. 💗</p>
+   <p style="text-align:center;font-size:19px;color:#d65b91"><b>Forever grateful for our story. ❤️</b></p>
+  </div>
+  <p>— Yours, Rohit 💌</p>
+  <div class="panda">🐼💗🌷💗🐼</div>
+ </section>
+</div>
+<script>
+const questions=[
+ ["Hamari story ka sabse pyaara part kya hai?","Chhoti-chhoti baatein 💬","Saath wali memories 📸","Har baar manana 🥹","Sab kuch! ❤️","Mere liye toh hamari poori story special hai."],
+ ["Agar hum ek din sirf apne liye plan karein?","Long walk 🌷","Movie + snacks 🍿","Chai aur endless talks ☕","Bas saath time 💗","Simple moments hi kabhi-kabhi sabse khoobsurat hote hain."],
+ ["Future ke liye ek wish?","Khushiyan ✨","Trust aur understanding 🤝","Dono ke dreams poore hon 🌈","All of these 💞","Meri bhi yahi wish hai—dono khush rahein aur grow karein."]
+];
+let qi=0;
+function show(id){document.querySelectorAll('.card section').forEach(s=>s.classList.add('hidden'));document.getElementById(id).classList.remove('hidden');}
+function render(){let q=questions[qi];document.getElementById('qtitle').textContent='Question '+(qi+1);document.getElementById('question').textContent=q[0];document.getElementById('bar').style.width=(qi/questions.length*100)+'%';let a=document.getElementById('answers');a.innerHTML='';q.slice(1,5).forEach(x=>{let b=document.createElement('button');b.textContent=x;b.onclick=()=>{a.querySelectorAll('button').forEach(z=>z.disabled=true);document.getElementById('reaction').textContent=q[5];document.getElementById('next').classList.remove('hidden')};a.appendChild(b)});}
+function nextQ(){qi++;if(qi<questions.length){document.getElementById('reaction').textContent='';document.getElementById('next').classList.add('hidden');render()}else show('ready')}
+function countdown(){show('count');let n=3;document.getElementById('number').textContent=n;let t=setInterval(()=>{n--;if(n>0)document.getElementById('number').textContent=n;else{clearInterval(t);show('final');for(let i=0;i<22;i++)setTimeout(heart,i*180)}},900)}
+function heart(){let e=document.createElement('div');e.className='heart';e.textContent=['💗','💕','🌸','✨','❤️'][Math.floor(Math.random()*5)];e.style.left=Math.random()*100+'vw';e.style.fontSize=(18+Math.random()*18)+'px';document.body.appendChild(e);setTimeout(()=>e.remove(),7000)}
+</script>
+</body></html>
